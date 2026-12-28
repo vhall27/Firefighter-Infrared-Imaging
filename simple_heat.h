@@ -4,6 +4,7 @@
 
 typedef struct {
     int read_ok;
+    int frame_ready;
     int valid;
     int angle_deg;
     int hottest_raw;
